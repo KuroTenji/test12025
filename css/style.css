@@ -1,0 +1,104 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+
+
+header{
+    width: 1920px;
+    height: 150px;
+    color: blue;
+    
+}
+
+
+
+header ul{
+     text-align: left;
+     padding-left: 473px;
+
+}
+
+header li{
+    padding-right: 26px;
+    display: inline;
+    color: #444444;
+}
+
+figure{
+    width: 960px;
+    height: 400px;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    -webkit-box-shadow: 20px 20px 13px 0 #A1A1A1;
+    box-shadow: 20px 20px 13px 0 #A1A1A1;
+}
+
+figcaption{
+    position: absolute;
+    background-color: #161616b8;
+    padding-right: 669px;
+    color: white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+    bottom: 380px;
+}
+
+main{
+    height: 600px;
+    
+}
+
+
+footer{
+    color: white;
+     /*960*/
+    width:1920px;
+    height:248px;
+    background-color:black;
+    bottom:0;
+}
+
+#top img{
+    padding-top: 30px;
+    padding-right: 180px;
+    
+}
+
+#art{
+    font-size: larger;
+    padding-top: 40px;
+    text-align: left;
+    padding-left: 470px;
+}
+
+#art il{
+    display: block;
+}
+
+#media{
+    text-align: left;
+    padding-left: 900px;
+}
+
+#media il{
+    display: block;
+}
+
+#recherche{
+    text-align: left;
+    padding-left: 1200px;
+}
+
+#recherche il{
+    display: block;
+}
+
+#avis{
+    bottom: 1;
+}
